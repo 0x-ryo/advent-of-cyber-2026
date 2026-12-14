@@ -37,15 +37,16 @@ Document the key steps, payloads, queries, or analysis used to solve the challen
 
 ---
 
-## Challenge Questions & Answers
+## Challenge Tasks & Answers
 
-1. **Question 1?**
-   - **Answer:** `...`
-   - **How:** Brief explanation.
+### Task X: <Task Title>
 
-2. **Question 2?**
-   - **Answer:** `...`
-   - **How:** Brief explanation.
+- **Question 1?**
+  - **Answer:** `...`
+  - **How we found it:** Brief explanation of the steps, GUI path, or command used.
+    ```bash
+    # command used (if applicable)
+    ```
 
 ---
 
