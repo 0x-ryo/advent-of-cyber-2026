@@ -6,7 +6,7 @@ Documenting my daily walkthroughs, notes, tools, and key takeaways for **TryHack
 
 | Day | Title | Category / Topic | Status | Writeup |
 | :-: | :--- | :--- | :---: | :--- |
-| 01 | *TBD* | *TBD* | ⬜ Pending | [Day 01](days/day-01/README.md) |
+| 01 | Who's Home? | Blue Team / Windows Forensics | ✅ Completed | [Day 01](days/day-01/README.md) |
 | 02 | *TBD* | *TBD* | ⬜ Pending | [Day 02](days/day-02/README.md) |
 | 03 | *TBD* | *TBD* | ⬜ Pending | [Day 03](days/day-03/README.md) |
 | 04 | *TBD* | *TBD* | ⬜ Pending | [Day 04](days/day-04/README.md) |
